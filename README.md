@@ -8,6 +8,8 @@ It is also designed to provide a high degree of interactivity, making it well-su
 
 ## Key Features
 
+- Run selected cells from a CPU notebook on an on-demand local or Kubernetes GPU worker. [Installation and examples](docs/portable-gpu-cells.md)
+
 - **GPU-Accelerated Notebooks** 🚀: Leverage GPU power for machine learning and deep learning workloads.
 
 - **Fully-Featured Jupyter Environment** 💻: Provides a robust Jupyter environment for interactive data analysis and model development.
