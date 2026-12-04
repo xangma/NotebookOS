@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "notebookos-cells"
+version = "0.1.0"
+description = "Run explicit IPython cells in a disposable local or Kubernetes worker"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = ["ipython>=8"]
+
+[project.optional-dependencies]
+tensors = ["torch>=2.1", "numpy"]
+test = ["pytest>=7", "ipykernel>=6", "jupyter-client>=8"]
+
+[tool.setuptools]
+packages = ["notebookos_cells"]
+package-dir = {notebookos_cells = "."}
+include-package-data = false
